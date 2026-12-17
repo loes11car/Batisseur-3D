@@ -1,0 +1,9 @@
+BATISSEUR 3D — FICHIERS DE DEPLOIEMENT
+
+Structure à conserver :
+- package.json
+- server.js
+- public/index.html
+
+Le serveur héberge le jeu et expose /health, /rooms et un WebSocket /ws.
+IMPORTANT : le multijoueur actuellement présent dans le fichier HTML utilise l'API de rooms de Claude (claude.use('room')). Le serveur Node fourni ici n'est pas encore branché à cette API dans le jeu : le déploiement hébergera le jeu, mais ne rendra pas à lui seul le multijoueur opérationnel. Cette intégration doit être faite séparément avant de promettre des parties en ligne.
